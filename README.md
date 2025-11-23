@@ -1,0 +1,3 @@
+# blog
+
+translations en.json
